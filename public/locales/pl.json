@@ -22,8 +22,9 @@
   },
   "contactInformation": {
     "salon": "SALON",
-    "streetName": "ul. Bałtycka 2",
-    "cityName": "31-214 Kraków",
+    "streetName": "ul. Zdrowa 1, lok 2",
+    "details": "wejście po prawej stronie budynku\nprzy sklepie Żabka",
+    "cityName": "31-216 Kraków",
     "openingHours": "Pn-Nd: 10:00 - 21:00",
     "contact": "KONTAKT",
     "phoneNumber": "+48 502 765 640",

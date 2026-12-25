@@ -23,6 +23,7 @@ function ContactInformation() {
         </Text>
         <Text fontWeight='bold'> JK Studio </Text>
         <Text mb='-2'> {t('contactInformation.streetName')} </Text>
+        <Text fontSize='sm'  whiteSpace="pre-line"> {t('contactInformation.details')} </Text>
         <Text> {t('contactInformation.cityName')}</Text>
         <Text> {t('contactInformation.openingHours')}</Text>
       </Stack>

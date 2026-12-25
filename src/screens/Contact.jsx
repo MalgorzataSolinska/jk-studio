@@ -38,7 +38,7 @@ function Contact() {
       </Box>
       <Box p={{ base: '10', md: '10' }} position='relative'>
         <Link
-          href='https://www.google.com/maps/place/JK+Studio/@50.0914824,19.942152,18z/data=!4m6!3m5!1s0x47165b6b8d9ee493:0xc5f1d1535048859!8m2!3d50.0917405!4d19.9432034!16s%2Fg%2F11w2wdy_4m?entry=ttu'
+          href='https://maps.app.goo.gl/MUBWEcamoc2KRT3c9'
           target='_blank'
         >
           <div ref={ref}>
@@ -51,7 +51,7 @@ function Contact() {
                 borderRadius='md'
                 _hover={{ transform: "scale(1.02)" }}
                 transition="all 0.2s ease-in-out"
-                src='../images/mapa.png'
+                src='../images/mapaZdrowa.png'
                 alt='Mapa'
                 fallback={<Skeleton />}
                 objectFit='cover'
