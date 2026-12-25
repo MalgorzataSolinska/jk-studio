@@ -23,8 +23,9 @@
 
   "contactInformation": {
     "salon": "SALON",
-    "streetName": "Bałtycka 2",
-    "cityName": "31-214 Kraków",
+    "streetName": "Zdrowa 1, unit 2",
+    "details": "entrance on the right side of the building\nnext to the Żabka store",
+    "cityName": "31-216 Kraków",
     "openingHours": "Mon-Sun: 10:00 - 21:00",
     "contact": "CONTACT",
     "phoneNumber": "+48 502 765 640",
